@@ -1,0 +1,105 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: lawngreen;
+    color: rgb(242, 10, 10);
+}
+
+header{
+    text-align: center;
+    background-color: blueviolet;
+    padding: 40px 20px;
+    border-bottom: 1px solid black;
+}
+
+header h1{
+    margin-bottom: 0;
+    font-size: 46px;
+}
+
+header p{
+    font-size: 24px;
+    color: orange;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+nav a{
+    text-decoration: none;
+    color: yellow;
+    border: 1px solid yellow;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+nav a:hover{
+    background-color: yellow;
+    color: black;
+}
+
+main{
+    width: 50%;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section{
+    background-color: blueviolet;
+    border: 1px solid black;
+    border-radius: 4px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+section h2{
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-size: 24px;
+}
+
+section p{
+    margin-bottom: 16px;
+}
+
+#Skills ul{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#Skills li{
+    background-color: aquamarine;
+    color: hotpink;
+    padding: 10px 16px;
+    border-radius: 4px;
+}
+
+.project{
+    border-top: 1px solid grey;
+    padding-top: 16px;
+    margin-top: 16px;
+}
+
+.project:first-of-type{
+    border-top: none;
+    padding-top: 0;
+    margin-top: 0;
+}
+
+#Contact h1{
+    font-size: 16px;
+    font-weight: 900;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    color: yellow;
+}
